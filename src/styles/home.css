@@ -1,0 +1,53 @@
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+
+.resume-preview {
+  flex: 1;
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.resume-header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.resume-header p {
+  margin: 6px 0 20px;
+  color: #6b7280;
+}
+
+.resume-line {
+  height: 1px;
+  background: #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.resume-preview h3 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.resume-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.resume-item span {
+  color: #6b7280;
+  font-size: 14px;
+}
